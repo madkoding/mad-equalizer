@@ -10,9 +10,9 @@
     "demo": "electron . --demo"
   },
   "devDependencies": {
-    "@electron/packager": "^20.3.0",
-    "electron": "^42.11.16",
-    "resedit": "^3.1.0"
+    "@electron/packager": "^20.3.1",
+    "electron": "^42.11.18",
+    "resedit": "^3.1.1"
   },
   "allowScripts": {
     "electron@42.11.16": true
